@@ -1,0 +1,4 @@
+# 카드뉴스 폴더만 올린다. 나머지(재료.txt, 사진, 기존판, .claude, CLAUDE.md, 홈페이지 파일)는 올리지 않는다.
+/*
+!/.gitignore
+!/cardnews/
